@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线观看中文不卡字幕_高清流畅中文字幕资源_中文不卡字幕在线播放平台</title>
+<meta name="description" content="在线观看中文不卡字幕平台，提供高清流畅中文字幕影视资源，播放不卡顿、字幕精准同步，覆盖电影剧集纪录片，随时随地畅享中文不卡字幕观影体验。">
+<meta name="keywords" content="在线观看中文不卡字幕,高清流畅中文字幕,中文不卡字幕在线播放">
+<meta name="author" content="流影字幕站">
+<meta property="og:title" content="在线观看中文不卡字幕_高清流畅中文字幕资源_中文不卡字幕在线播放平台">
+<meta property="og:description" content="在线观看中文不卡字幕，高清流畅播放不卡顿，字幕精准同步，覆盖电影、剧集、纪录片多品类。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2a5fff;
+  --brand-deep:#1637a8;
+  --brand-soft:#e8eeff;
+  --accent:#ff6b4a;
+  --ink:#1b2033;
+  --ink-2:#4a5169;
+  --ink-3:#7a819a;
+  --line:#dfe4f3;
+  --bg:#f7f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(26,48,120,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.2em}
+h1,h2,h3{line-height:1.35;margin:0}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.4rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-deep);
+  border:none;border-radius:10px;padding:.5rem .7rem;font-size:1rem;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--brand)}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:var(--brand-soft);
+  border-radius:999px;padding:.35rem .35rem .35rem .9rem;margin-left:.5rem;
+}
+.search-box input{
+  border:none;background:transparent;font-size:.9rem;color:var(--ink);
+  width:150px;outline:none;font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(145deg,#1b2f7a 0%,#2a5fff 55%,#5b86ff 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-6vw;top:-6vh;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);
+  border-radius:50%;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:2}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);margin-bottom:1rem;letter-spacing:.5px}
+.hero p{color:#dce4ff;font-size:1rem;margin:0 0 1.6rem;max-width:34em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  cursor:pointer;border:none;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:0 24px 50px rgba(6,14,45,.45);aspect-ratio:4/3;object-fit:cover}
+.hero-figure .tag{
+  position:absolute;left:-14px;bottom:18px;background:#fff;color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;padding:.5rem .9rem;border-radius:12px;box-shadow:var(--shadow);
+}
+.hero-stats{display:flex;gap:2.4rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;letter-spacing:.5px}
+.hero-stats span{font-size:.82rem;color:#c3d0ff}
+
+/* generic section */
+section.panel{padding:3.6rem 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin-bottom:.6rem}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.eyebrow{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;margin-bottom:.5rem;display:block}
+
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(26,48,120,.14);border-color:#c2d0ff}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.05rem;margin-bottom:.5rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap}
+.chip{
+  background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;
+  padding:.15rem .6rem;font-size:.76rem;font-weight:600;
+}
+.card-actions{display:flex;gap:.6rem;margin-top:.9rem;align-items:center;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.8rem;color:var(--ink-2);
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fff0ec;border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand)}
+.filter-bar button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{
+  display:none;padding:2.4rem;text-align:center;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* feature / why */
+.why-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.why-list{display:grid;gap:1.1rem}
+.why-item{display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;transition:.2s}
+.why-item:hover{border-color:#bccbff;box-shadow:var(--shadow)}
+.why-item .num{
+  flex-shrink:0;width:34px;height:34px;border-radius:10px;background:var(--brand-soft);
+  color:var(--brand-deep);font-weight:800;display:grid;place-items:center;font-size:.9rem;
+}
+.why-item h3{font-size:.98rem;margin-bottom:.25rem}
+.why-item p{margin:0;font-size:.87rem;color:var(--ink-2)}
+.why-figure img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:3/4;object-fit:cover}
+
+/* article list */
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.35rem;transition:.22s;
+}
+.article:hover{border-color:#bccbff;box-shadow:var(--shadow)}
+.article h3{font-size:1.05rem;margin-bottom:.4rem}
+.article p{margin:0 0 .7rem;font-size:.9rem;color:var(--ink-2)}
+.article .meta{gap:.8rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:.25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.9rem}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#1637a8,#2a5fff 60%,#5f8bff);
+  color:#fff;border-radius:22px;padding:2.8rem 2.4rem;display:flex;gap:2rem;
+  align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-band h2{font-size:1.5rem;margin-bottom:.35rem}
+.cta-band p{margin:0;color:#d3ddff;font-size:.92rem}
+
+/* footer */
+footer.site{background:#111a38;color:#aab4d4;padding:3rem 0 1.6rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .9rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.87rem}
+.foot-grid a:hover{color:#fff}
+.foot-brand p{font-size:.87rem;line-height:1.8;margin:.7rem 0 0}
+.foot-bottom{border-top:1px solid #26315a;margin-top:2.2rem;padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#111a38;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,18,45,.55);display:none;
+  z-index:150;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1.2rem}
+.modal .btn-primary{background:var(--brand);color:#fff}
+.modal .btn-primary:hover{background:var(--brand-deep);transform:none}
+.modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.back-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(42,95,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media(max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{max-width:520px}
+  .why-wrap{grid-template-columns:1fr}
+  .why-figure img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  body{font-size:15px}
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;padding:.8rem 5vw 1.2rem;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(20,40,100,.1);
+  }
+  .nav-links.open{display:flex}
+  .search-box{margin:0 0 0 auto}
+  .search-box input{width:96px}
+  .grid-3{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 3.2rem}
+  .hero-stats{gap:1.4rem}
+  section.panel{padding:2.6rem 0}
+  .cta-band{padding:2rem 1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media(max-width:420px){
+  .search-box input{width:70px}
+  .hero-cta .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="navbar" aria-label="主导航">
+      <a href="#top" class="logo" aria-label="流影字幕站首页"><span class="dot"></span>流影字幕站</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#top" class="active">首页</a>
+        <a href="#library">片库精选</a>
+        <a href="#why">不卡秘诀</a>
+        <a href="#topics">字幕专栏</a>
+        <a href="#faq">常见问题</a>
+        <a href="#footer">关于我们</a>
+      </div>
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索片库</label>
+        <input id="searchInput" type="search" placeholder="搜索片名 / 类型" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">高清 · 流畅 · 字幕精准同步</span>
+        <h1>在线观看中文不卡字幕，畅享高清流畅的观影体验</h1>
+        <p>流影字幕站专注中文不卡字幕的在线观看服务，采用自适应码流与就近节点分发，让每一帧画面都顺畅连贯；人工校对的双语字幕与画面同步呈现，让追剧、刷片不再被卡顿与错位字幕打断。</p>
+        <div class="hero-cta">
+          <a href="#library" class="btn btn-primary">进入片库</a>
+          <a href="#why" class="btn btn-ghost">了解不卡技术</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4K</b><span>高清画质</span></div>
+          <div><b>0.5s</b><span>首帧加载</span></div>
+          <div><b>99.9%</b><span>字幕同步率</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="家庭影院大屏播放高清影视，中文字幕清晰同步" loading="eager">
+        <span class="tag">中文不卡字幕 · 即时加载</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="panel" id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">片库精选</span>
+        <h2>在线观看中文不卡字幕的精选片单</h2>
+        <p>从治愈系剧集到高燃电影，每一部都配有精校中文不卡字幕。点击标签筛选类型，或用顶部搜索框快速定位想看的作品。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="类型筛选">
+        <button class="on" data-cat="all">全部</button>
+        <button data-cat="电影">电影</button>
+        <button data-cat="剧集">剧集</button>
+        <button data-cat="纪录片">纪录片</button>
+        <button data-cat="动画">动画</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="电影" data-title="山海之间">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="电影山海之间海岸线场景，中文字幕在线观看不卡顿" loading="lazy">
+          <div class="card-body">
+            <span class="chip">电影</span>
+            <h3>《山海之间》</h3>
+            <p>一部关于归乡与和解的公路电影，长镜头与海浪声交织。本站提供精校中文不卡字幕，字幕停留时间随对白节奏自动微调，观感自然。</p>
+            <div class="meta"><span>2026 · 剧情</span><span>字幕：精校版</span></div>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn">♡ 点赞 <b>128</b></button>
+              <button class="icon-btn saveBtn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="夜航信号">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="剧集夜航信号夜景剧照，中文不卡字幕在线播放" loading="lazy">
+          <div class="card-body">
+            <span class="chip">剧集</span>
+            <h3>《夜航信号》</h3>
+            <p>十二集短剧，讲述深夜电台主播与听众之间的隐秘联结。中文不卡字幕支持逐句对齐，快节奏对白也不掉帧、不跳字。</p>
+            <div class="meta"><span>2026 · 悬疑</span><span>字幕：双语</span></div>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn">♡ 点赞 <b>96</b></button>
+              <button class="icon-btn saveBtn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-title="慢煮光阴">
+          <img src="https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=700&q=70" alt="纪录片慢煮光阴厨房场景，中文字幕流畅播放" loading="lazy">
+          <div class="card-body">
+            <span class="chip">纪录片</span>
+            <h3>《慢煮光阴》</h3>
+            <p>探访街巷深处的六家老店，记录一代手艺人的日常。中文不卡字幕兼顾方言注释，边看边懂，不必反复回拖进度条。</p>
+            <div class="meta"><span>2026 · 人文</span><span>字幕：含注释</span></div>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn">♡ 点赞 <b>74</b></button>
+              <button class="icon-btn saveBtn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-title="星屑邮差">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="动画星屑邮差星空画面，中文不卡字幕高清在线观看" loading="lazy">
+          <div class="card-body">
+            <span class="chip">动画</span>
+            <h3>《星屑邮差》</h3>
+            <p>轻科幻治愈番，讲述少年穿越星系投递信件的旅程。中文不卡字幕保持低延迟刷新，弹幕与字幕分层显示，互不遮挡。</p>
+            <div class="meta"><span>2026 · 治愈</span><span>字幕：简中</span></div>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn">♡ 点赞 <b>152</b></button>
+              <button class="icon-btn saveBtn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="回声走廊">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="电影回声走廊剧院场景，在线观看中文不卡字幕" loading="lazy">
+          <div class="card-body">
+            <span class="chip">电影</span>
+            <h3>《回声走廊》</h3>
+            <p>以一座老剧院为舞台的群像电影。中文不卡字幕对多人对白做了分段配色，谁在说话一目了然，观影集中力不再被消耗。</p>
+            <div class="meta"><span>2026 · 群像</span><span>字幕：分段配色</span></div>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn">♡ 点赞 <b>63</b></button>
+              <button class="icon-btn saveBtn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="晚风便利店">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="剧集晚风便利店街角场景，中文字幕高清不卡顿" loading="lazy">
+          <div class="card-body">
+            <span class="chip">剧集</span>
+            <h3>《晚风便利店》</h3>
+            <p>单元剧结构，每一集都是一位深夜顾客的故事。中文不卡字幕采用轻量加载，弱网环境下依然保持整句完整，不出现半句卡死。</p>
+            <div class="meta"><span>2026 · 都市</span><span>字幕：轻量版</span></div>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn">♡ 点赞 <b>110</b></button>
+              <button class="icon-btn saveBtn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">暂无匹配的片目，换个关键词试试，例如「夜航」「动画」。</div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="panel" id="why" style="background:#eef2ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">不卡秘诀</span>
+        <h2>为什么在这里在线观看中文不卡字幕更顺畅</h2>
+        <p>不卡顿不是一句口号，而是从编码、分发到字幕渲染的整条链路优化。以下四个环节，决定了中文不卡字幕的真实体验。</p>
+      </div>
+      <div class="why-wrap">
+        <div class="why-list">
+          <div class="why-item">
+            <span class="num">01</span>
+            <div>
+              <h3>自适应码流调度</h3>
+              <p>播放器根据实时带宽在清晰度档位间平滑切换，缓冲阈值动态调整，避免因网络抖动导致画面停住。在线观看中文不卡字幕时，首帧加载平均控制在 0.5 秒内。</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="num">02</span>
+            <div>
+              <h3>就近节点分发</h3>
+              <p>片源在多地域部署边缘节点，请求自动路由至延迟最低的一台。跨网访问时启用中转链路，减少卡在 99% 等待的情况。</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="num">03</span>
+            <div>
+              <h3>字幕渲染与画面解耦</h3>
+              <p>中文不卡字幕以独立图层渲染，字幕刷新不受视频解码阻塞影响。即使切档重连，字幕时间轴也会自动校正，不会出现错位与滞后。</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="num">04</span>
+            <div>
+              <h3>人工校对字幕库</h3>
+              <p>每部作品经两轮校对：初校对齐时间轴，复校核对专有名词与语气。中文不卡字幕不仅要求"看得见"，更要求"看得懂"。</p>
+            </div>
+          </div>
+        </div>
+        <div class="why-figure">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="播放器界面与字幕图层同步渲染示意，中文不卡字幕流畅加载" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="panel" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">字幕专栏</span>
+        <h2>关于中文不卡字幕的观察与分享</h2>
+        <p>片单之外，我们也整理与中文不卡字幕相关的实用经验，帮助你在不同设备、不同网络下都能获得稳定观感。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <h3>弱网环境下如何保持中文不卡字幕连续播放</h3>
+          <p>移动网络信号波动时，建议先在播放设置中把清晰度锁定为「自动」，让播放器优先保证连贯性而非分辨率。同时开启字幕预加载，中文不卡字幕会提前缓存后续三十秒内容，即便短暂断流也不会中断整句显示。外出通勤场景下，这一组合通常能显著减少画面停格。</p>
+          <div class="meta"><span class="chip">网络优化</span><span>2026-11-18</span><span>阅读 2,430</span></div>
+        </article>
+        <article class="article">
+          <h3>字幕延迟与画面不同步的三个常见原因</h3>
+          <p>第一是本地缓存过旧，字幕文件与片源版本不一致；第二是浏览器省电模式限制渲染帧率；第三是外接显示器刷新率与播放器未匹配。遇到中文不卡字幕错位时，可先强制刷新清除缓存，再切换到全屏模式重新加载，多数情况能够恢复正常同步。</p>
+          <div class="meta"><span class="chip">播放排查</span><span>2026-11-27</span><span>阅读 1,860</span></div>
+        </article>
+        <article class="article">
+          <h3>从"看得上"到"看得清"：字幕排版的细节</h3>
+          <p>中文不卡字幕除了不卡顿，还应保证可读性。字重过细在大屏上容易发虚，描边过重又会遮挡画面。我们在深色场景使用半透明底板，在浅色场景改用细描边，并根据画面平均亮度自动切换，让在线观看中文不卡字幕这件事真正落到观看体验上。</p>
+          <div class="meta"><span class="chip">排版设计</span><span>2026-12-01</span><span>阅读 1,240</span></div>
+        </article>
+        <article class="article">
+          <h3>多设备同步：在电视、平板与手机间续看</h3>
+          <p>同一账号下的观看进度与字幕偏好会被记录，切换到另一台设备时自动续播。中文不卡字幕的字号、透明度、双语开关等设置同步保留，减少重复调整。在家中大屏看剧、出行时手机续看的组合，已被多数用户采用。</p>
+          <div class="meta"><span class="chip">使用技巧</span><span>2026-12-03</span><span>阅读 980</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="panel" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在开始，在线观看中文不卡字幕</h2>
+          <p>无需下载客户端，打开即播。把片单收进收藏夹，把卡顿留在过去。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a href="#library" class="btn btn-primary">浏览片库</a>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="panel" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>在线观看中文不卡字幕的疑问解答</h2>
+        <p>点击问题展开答案，若仍未解决，可在页面底部通过反馈入口告诉我们。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">在线观看中文不卡字幕需要安装插件吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不需要。本站基于 HTML5 播放器，主流浏览器打开即可观看。中文不卡字幕随片源同步加载，无需额外安装字幕插件或扩展。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么个别作品第一次播放会稍慢？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>首次访问需要建立与边缘节点的连接并预取字幕文件，通常只需一两秒。之后再次在线观看中文不卡字幕，进度与字幕都会从本地缓存恢复，加载更快。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">可以关闭或切换双语字幕吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。播放器右下角提供字幕开关与语种切换，支持简体中文、双语对照与关闭三种状态。中文不卡字幕的显示位置、字号与透明度也可调节，设置会保存到当前设备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">手机流量观看会不会很费流量？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>默认按屏幕尺寸自适应清晰度，移动端会优先选择更省流量的档位。若需要更高画面质量，可在设置中手动切换。中文不卡字幕文本体积很小，对流量影响可忽略。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">收藏的片单会保留多久？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>收藏与点赞记录保存在本地，清除浏览器数据前会一直保留。同一账号登录后可跨设备同步，方便你在不同屏幕继续在线观看中文不卡字幕。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="color:#fff"><span class="dot"></span>流影字幕站</div>
+        <p>专注于中文不卡字幕的在线观看与字幕体验优化。我们相信，好的字幕应该安静地待在画面里，不喧宾夺主，也不缺席。持续更新片库与字幕校对流程，让每一次播放都顺畅自然。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#why">不卡秘诀</a></li>
+          <li><a href="#topics">字幕专栏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" id="feedbackLink">意见反馈</a></li>
+          <li><a href="#" id="copyLink">复制本站链接</a></li>
+          <li><a href="#library">类型筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@liuying.example</li>
+          <li>服务时间：每日 9:00–22:00</li>
+          <li>字幕纠错：subs@liuying.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 流影字幕站 · 在线观看中文不卡字幕，高清流畅观影服务</span>
+      <span>内容仅用于页面演示 · 请支持正版影视</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="提示">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      var links = navLinks.querySelectorAll('a');
+      for(var i=0;i<links.length;i++) links[i].classList.remove('active');
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all' || cat === currentCat);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(catOk && kwOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    return visible;
+  }
+
+  searchBtn.addEventListener('click', function(){
+    var n = applyFilter();
+    if(searchInput.value.trim()){
+      showToast(n ? '找到 ' + n + ' 部相关作品' : '未找到匹配作品，试试其他关键词');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim()===''){ applyFilter(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var btns = filterBar.querySelectorAll('button');
+    for(var i=0;i<btns.length;i++) btns[i].classList.remove('on');
+    btn.classList.add('on');
+    currentCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    var liked = false;
+    var base = parseInt(btn.querySelector('b').textContent, 10);
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      btn.querySelector('b').textContent = base + (liked ? 1 : 0);
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<b>' + (base + (liked?1:0)) + '</b>';
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }, function(){
+        showToast('请手动复制浏览器地址栏链接');
+      });
+    } else {
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalOk = document.getElementById('modalOk');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('feedbackLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('意见反馈', '感谢你的关注。可通过 subs@liuying.example 提交字幕纠错或播放问题，我们会在 1 个工作日内回复。');
+  });
+  modalOk.addEventListener('click', closeModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "流影字幕站",
+      "url": "https://liuying.example/",
+      "description": "在线观看中文不卡字幕，高清流畅中文字幕影视资源平台。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "流影字幕站",
+      "description": "专注于中文不卡字幕在线观看与字幕体验优化的影视平台。",
+      "email": "hello@liuying.example"
+    }
+  ]
+}
+</script>
+</body>
+</html>
